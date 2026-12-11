@@ -1,0 +1,19 @@
+
+# LangChain core and framework
+langchain
+langchain-core
+langgraph
+
+# Grok (xAI) integration
+langchain-xai
+
+# Tavily search integration
+langchain-tavily
+
+# Web scraping
+beautifulsoup4
+requests
+lxml
+
+# Environment variables
+python-dotenv
