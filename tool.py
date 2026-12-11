@@ -16,7 +16,7 @@ def web_search(query : str)-> str:
     
     return result;
 
-result =  web_search.invoke("what is the job market condition ? ")
+# result =  web_search.invoke("what is the job market condition ? ")
 # print(result['results'][0]['content'])
 
 
@@ -33,6 +33,6 @@ def web_scraping(url : str)->str:
     except Exception as e:
         return f"Couldn't reach to url : {str(e)}"
     
-print(web_scraping.invoke("https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel"))
+# print(web_scraping.invoke("https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel"))
     
 

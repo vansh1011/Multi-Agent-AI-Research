@@ -86,7 +86,7 @@ writer_prompt = ChatPromptTemplate.from_messages([
 ])
 
 
-writer_chain = writer_prompt | llm | StrOutputParser
+writer_chain = writer_prompt | llm | StrOutputParser()
 
 
 # critic chain
@@ -141,8 +141,7 @@ Important rules:
     ("human", """
 Evaluate the following research conducted by my AI research agents.
 
-Research Topic:
-{topic}
+
 
 Research Collected:
 {research}
@@ -172,5 +171,5 @@ a reliable research report.
 ])
 
 
-critic_chain = critic_promt | llm | StrOutputParser
+critic_chain = critic_promt | llm | StrOutputParser()
 
